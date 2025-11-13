@@ -1,0 +1,17 @@
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.frmAddCustomer.resources
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.frmCustomer.resources
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.csproj.GenerateResource.cache
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.GeneratedMSBuildEditorConfig.editorconfig
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.AssemblyInfoInputs.cache
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.AssemblyInfo.cs
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.csproj.CoreCompileInputs.cache
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.exe
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.deps.json
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.runtimeconfig.json
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.dll
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\bin\Debug\net7.0-windows\CustomerMaintenance.pdb
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.dll
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\refint\CustomerMaintenance.dll
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.pdb
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\CustomerMaintenance.genruntimeconfig.cache
+H:\C#-20250819T190442Z-1-001\C#\ExStarts\ch14\CustomerMaintenance\CustomerMaintenance\obj\Debug\net7.0-windows\ref\CustomerMaintenance.dll
